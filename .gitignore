@@ -1,0 +1,4 @@
+*.env
+.htpasswd*
+observability.env
+alloy.env
